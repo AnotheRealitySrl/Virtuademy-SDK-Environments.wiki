@@ -1,4 +1,4 @@
-# Welcome to the Reflectis SDK Creator Kit wiki!
+# Introduction
 
 Reflectis SDK is a library of interactive prefabs and individual scripts that define various behaviors and interactions within Reflectis environments.
 
@@ -13,7 +13,7 @@ Additionally, several drag-and-drop prefabs are present in the scene and ready f
 * Tutorial Panel
 * Visual Scripting
 
-However, before using them, it’s necessary to set up the project, set up the scene, and install and set up the addressable system to receive the SDK and all its functionalities.
+However, before using them, it’s necessary to **set up the project, set up the scene,** and **install and set up the addressable system** to receive the SDK and all its functionalities.
 
 Remember that the platform allows for the creation of VR and WebGL experiences, enabling both systems to coexist. 
 
